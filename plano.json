@@ -1,5 +1,5 @@
 {
- "versao": "2026-12-10 · 1",
+ "versao": "2026-12-10 · 2",
  "atualizadoEm": "10/12/2026",
  "days": [
   {
@@ -504,11 +504,11 @@
      "prescricao": "3 × 10"
     },
     {
-     "nome": "Abdominal na polia",
+     "nome": "Abdômen: na polia",
      "prescricao": "3 × 12"
     },
     {
-     "nome": "Elevação de pernas",
+     "nome": "Abdômen: elevação de pernas",
      "prescricao": "3 × 12"
     }
    ]
@@ -696,5 +696,483 @@
    "t": "Dias livres",
    "x": "Cama até meia-noite e meia, acorda até 9h. No máximo ~1h30 de diferença dos dias de plantão."
   }
- ]
+ ],
+ "guia": {
+  "Supino reto com barra": {
+   "musculos": "Peitoral, ombro anterior, tríceps",
+   "icone": "figure.strengthtraining.traditional",
+   "descanso": 150,
+   "passos": [
+    "Deite com os olhos embaixo da barra, pés firmes no chão e escápulas juntas e para baixo.",
+    "Pegada um pouco mais aberta que os ombros. Desça a barra controlada até tocar a parte baixa do peito, cotovelos a ~45° do tronco.",
+    "Empurre para cima e levemente para trás, sem tirar o glúteo do banco."
+   ],
+   "erros": [
+    "Cotovelos abertos a 90° (sobrecarrega o ombro)",
+    "Quicar a barra no peito"
+   ]
+  },
+  "Remada curvada ou cavalinho": {
+   "musculos": "Dorsal, trapézio médio, bíceps",
+   "icone": "figure.rower",
+   "descanso": 150,
+   "passos": [
+    "Quadril para trás, tronco inclinado ~45°, coluna neutra e joelhos levemente flexionados.",
+    "Puxe a barra em direção ao umbigo levando os cotovelos para trás.",
+    "Aperte as escápulas no topo e desça controlando."
+   ],
+   "erros": [
+    "Arredondar a lombar",
+    "Levantar o tronco para roubar a carga"
+   ]
+  },
+  "Desenvolvimento com halteres sentado": {
+   "musculos": "Ombro anterior e lateral, tríceps",
+   "icone": "figure.strengthtraining.functional",
+   "descanso": 120,
+   "passos": [
+    "Banco a 80–90°, halteres na altura das orelhas, punhos sobre os cotovelos.",
+    "Empurre para cima até quase estender os braços, aproximando os halteres.",
+    "Desça até os cotovelos ficarem um pouco abaixo dos ombros."
+   ],
+   "erros": [
+    "Arquear muito a lombar",
+    "Descer só até a metade"
+   ]
+  },
+  "Puxada frontal aberta": {
+   "musculos": "Dorsal, redondo maior, bíceps",
+   "icone": "figure.rower",
+   "descanso": 120,
+   "passos": [
+    "Coxas presas, pegada aberta, peito alto e leve inclinação para trás.",
+    "Puxe a barra até a parte alta do peito levando os cotovelos para baixo e para trás.",
+    "Suba controlando até esticar os braços, sentindo o dorsal alongar."
+   ],
+   "erros": [
+    "Puxar atrás da nuca",
+    "Balançar o tronco"
+   ]
+  },
+  "Elevação lateral": {
+   "musculos": "Ombro lateral",
+   "icone": "figure.strengthtraining.functional",
+   "descanso": 75,
+   "passos": [
+    "Em pé, halteres ao lado do corpo, cotovelos levemente flexionados.",
+    "Eleve os braços para os lados até a altura dos ombros, como se derramasse água de uma jarra.",
+    "Desça devagar, em 2–3 segundos."
+   ],
+   "erros": [
+    "Subir acima da linha do ombro com o trapézio",
+    "Dar impulso com o corpo"
+   ]
+  },
+  "Elevação lateral (última com drop)": {
+   "musculos": "Ombro lateral",
+   "icone": "figure.strengthtraining.functional",
+   "descanso": 75,
+   "passos": [
+    "Mesma execução da elevação lateral.",
+    "Na última série, ao chegar na falha, pegue um halter ~30% mais leve e continue sem descanso.",
+    "Mantenha a descida lenta mesmo no drop."
+   ],
+   "erros": [
+    "Perder a técnica no drop",
+    "Usar o trapézio para subir"
+   ]
+  },
+  "Tríceps na corda": {
+   "musculos": "Tríceps",
+   "icone": "figure.strengthtraining.functional",
+   "descanso": 60,
+   "passos": [
+    "Cotovelos colados ao corpo, tronco levemente à frente.",
+    "Empurre a corda para baixo e abra as pontas no final.",
+    "Volte até os antebraços passarem da horizontal, sem mexer os cotovelos."
+   ],
+   "erros": [
+    "Cotovelos indo para frente",
+    "Usar o peso do corpo"
+   ]
+  },
+  "Rosca direta com barra": {
+   "musculos": "Bíceps",
+   "icone": "figure.strengthtraining.functional",
+   "descanso": 75,
+   "passos": [
+    "Em pé, pegada na largura dos ombros, cotovelos ao lado do corpo.",
+    "Suba a barra flexionando só o cotovelo.",
+    "Desça até estender quase todo o braço, controlando."
+   ],
+   "erros": [
+    "Jogar o tronco para trás",
+    "Cotovelos andando para frente"
+   ]
+  },
+  "Abdômen: infra no banco": {
+   "musculos": "Reto abdominal (porção inferior)",
+   "icone": "figure.core.training",
+   "descanso": 45,
+   "passos": [
+    "Deitado no banco, segure atrás da cabeça, pernas juntas e joelhos levemente flexionados.",
+    "Suba as pernas e tire o quadril do banco, enrolando a pelve.",
+    "Desça devagar sem encostar os pés no chão."
+   ],
+   "erros": [
+    "Só balançar as pernas sem tirar o quadril",
+    "Descer rápido"
+   ]
+  },
+  "Abdômen: prancha lateral": {
+   "musculos": "Oblíquos, glúteo médio",
+   "icone": "figure.core.training",
+   "descanso": 45,
+   "passos": [
+    "Apoie o antebraço sob o ombro e os pés empilhados.",
+    "Suba o quadril até o corpo formar uma linha reta.",
+    "Segure o tempo indicado respirando normal. Troque de lado."
+   ],
+   "erros": [
+    "Quadril caindo",
+    "Ombro longe do cotovelo"
+   ]
+  },
+  "Agachamento livre ou hack": {
+   "musculos": "Quadríceps, glúteo, adutores",
+   "icone": "figure.strengthtraining.traditional",
+   "descanso": 180,
+   "passos": [
+    "Pés na largura dos ombros, pontas um pouco para fora, barra apoiada no trapézio.",
+    "Desça empurrando quadril para trás e joelhos na direção das pontas dos pés, até a coxa passar da paralela se a mobilidade deixar.",
+    "Suba empurrando o chão, peito alto e coluna neutra."
+   ],
+   "erros": [
+    "Joelhos fechando para dentro",
+    "Calcanhar saindo do chão"
+   ]
+  },
+  "Leg press 45°": {
+   "musculos": "Quadríceps, glúteo",
+   "icone": "figure.strengthtraining.functional",
+   "descanso": 120,
+   "passos": [
+    "Costas e quadril colados no encosto, pés no meio da plataforma na largura do quadril.",
+    "Desça até os joelhos formarem ~90° sem a lombar descolar.",
+    "Empurre sem travar totalmente os joelhos."
+   ],
+   "erros": [
+    "Descer tanto que o quadril sai do banco",
+    "Travar o joelho no topo"
+   ]
+  },
+  "Stiff com barra": {
+   "musculos": "Posterior de coxa, glúteo, lombar",
+   "icone": "figure.strengthtraining.traditional",
+   "descanso": 150,
+   "passos": [
+    "Em pé, barra na frente das coxas, joelhos levemente flexionados e fixos.",
+    "Leve o quadril para trás e desça a barra rente às pernas até sentir o posterior alongar.",
+    "Volte contraindo glúteo, sem hiperestender a lombar."
+   ],
+   "erros": [
+    "Arredondar as costas",
+    "Dobrar demais os joelhos (vira agachamento)"
+   ]
+  },
+  "Cadeira extensora": {
+   "musculos": "Quadríceps",
+   "icone": "figure.strengthtraining.functional",
+   "descanso": 75,
+   "passos": [
+    "Ajuste o encosto para o joelho ficar alinhado ao eixo da máquina.",
+    "Estenda as pernas até em cima e segure 1 segundo.",
+    "Desça em 2–3 segundos."
+   ],
+   "erros": [
+    "Tirar o quadril do banco",
+    "Soltar o peso na descida"
+   ]
+  },
+  "Mesa flexora": {
+   "musculos": "Posterior de coxa",
+   "icone": "figure.strengthtraining.functional",
+   "descanso": 75,
+   "passos": [
+    "Deitado, joelhos logo fora do banco, rolo acima do calcanhar.",
+    "Flexione as pernas trazendo o rolo em direção ao glúteo.",
+    "Desça controlando sem estender totalmente de forma brusca."
+   ],
+   "erros": [
+    "Levantar o quadril da mesa",
+    "Movimento curto"
+   ]
+  },
+  "Panturrilha em pé": {
+   "musculos": "Gastrocnêmio",
+   "icone": "figure.strengthtraining.functional",
+   "descanso": 60,
+   "passos": [
+    "Ponta dos pés no degrau, calcanhares para fora.",
+    "Desça o calcanhar o máximo que der, alongando.",
+    "Suba na ponta dos pés e segure 1 segundo em cima."
+   ],
+   "erros": [
+    "Fazer quicando",
+    "Amplitude curta"
+   ]
+  },
+  "Abdômen: elevação de pernas": {
+   "musculos": "Reto abdominal, flexores do quadril",
+   "icone": "figure.core.training",
+   "descanso": 45,
+   "passos": [
+    "Deitado ou pendurado na barra, pernas estendidas ou semiflexionadas.",
+    "Suba as pernas até ~90° e tente enrolar a pelve no final.",
+    "Desça devagar sem arquear a lombar."
+   ],
+   "erros": [
+    "Lombar descolando do chão",
+    "Usar balanço"
+   ]
+  },
+  "Abdômen: prancha": {
+   "musculos": "Core inteiro",
+   "icone": "figure.core.training",
+   "descanso": 45,
+   "passos": [
+    "Antebraços no chão sob os ombros, corpo em linha reta da cabeça aos pés.",
+    "Contraia abdômen e glúteo, empurrando o chão com os antebraços.",
+    "Segure o tempo indicado respirando normal."
+   ],
+   "erros": [
+    "Quadril alto demais ou caindo",
+    "Prender a respiração"
+   ]
+  },
+  "Supino inclinado com halteres": {
+   "musculos": "Peitoral superior, ombro anterior",
+   "icone": "figure.strengthtraining.functional",
+   "descanso": 120,
+   "passos": [
+    "Banco a 30°, halteres na linha do peito, escápulas juntas.",
+    "Desça até os cotovelos ficarem um pouco abaixo do banco.",
+    "Empurre para cima aproximando os halteres, sem bater um no outro."
+   ],
+   "erros": [
+    "Banco inclinado demais (vira ombro)",
+    "Descer pouco"
+   ]
+  },
+  "Puxada com triângulo": {
+   "musculos": "Dorsal, bíceps",
+   "icone": "figure.rower",
+   "descanso": 90,
+   "passos": [
+    "Pegada neutra no triângulo, peito alto.",
+    "Puxe até o triângulo encostar no alto do peito, cotovelos rente ao corpo.",
+    "Suba controlando e alongue bem em cima."
+   ],
+   "erros": [
+    "Inclinar muito o tronco para trás",
+    "Puxar só com os braços"
+   ]
+  },
+  "Crucifixo máquina (peck deck)": {
+   "musculos": "Peitoral",
+   "icone": "figure.strengthtraining.functional",
+   "descanso": 75,
+   "passos": [
+    "Banco ajustado para as mãos ficarem na altura do peito.",
+    "Feche os braços em arco até as mãos quase se encontrarem e aperte 1 segundo.",
+    "Volte devagar até sentir o peito alongar, sem passar da linha do ombro."
+   ],
+   "erros": [
+    "Ombros subindo",
+    "Voltar rápido demais"
+   ]
+  },
+  "Remada baixa": {
+   "musculos": "Dorsal, trapézio médio, romboides",
+   "icone": "figure.rower",
+   "descanso": 90,
+   "passos": [
+    "Sentado, pés apoiados, joelhos levemente flexionados, coluna neutra.",
+    "Puxe o triângulo até o abdômen levando os cotovelos para trás.",
+    "Estenda os braços à frente sem arredondar as costas."
+   ],
+   "erros": [
+    "Balançar o tronco",
+    "Ombros subindo para as orelhas"
+   ]
+  },
+  "Crucifixo inverso ou face pull": {
+   "musculos": "Deltoide posterior, trapézio médio",
+   "icone": "figure.strengthtraining.functional",
+   "descanso": 60,
+   "passos": [
+    "No face pull: corda na altura dos olhos, pegada por cima.",
+    "Puxe a corda em direção ao rosto abrindo as mãos e girando os ombros para fora.",
+    "Segure 1 segundo e volte controlando."
+   ],
+   "erros": [
+    "Usar muita carga e puxar com o corpo",
+    "Cotovelos abaixo da linha dos ombros"
+   ]
+  },
+  "Rosca martelo + tríceps francês (bi-set)": {
+   "musculos": "Bíceps, braquial, tríceps",
+   "icone": "figure.strengthtraining.functional",
+   "descanso": 90,
+   "passos": [
+    "Rosca martelo: halteres com pegada neutra, suba sem mexer os cotovelos.",
+    "Sem descanso, tríceps francês: halter atrás da cabeça com as duas mãos, estenda os cotovelos para cima.",
+    "Descanse só depois de fazer os dois."
+   ],
+   "erros": [
+    "Cotovelos abrindo no francês",
+    "Balançar o corpo na rosca"
+   ]
+  },
+  "Abdômen: na polia": {
+   "musculos": "Reto abdominal",
+   "icone": "figure.core.training",
+   "descanso": 45,
+   "passos": [
+    "Ajoelhado de frente para a polia alta, corda atrás da cabeça.",
+    "Enrole o tronco levando os cotovelos em direção aos joelhos.",
+    "Volte devagar sem sentar nos calcanhares."
+   ],
+   "erros": [
+    "Puxar com os braços",
+    "Movimentar o quadril em vez da coluna"
+   ]
+  },
+  "Abdômen: dead bug": {
+   "musculos": "Core profundo",
+   "icone": "figure.core.training",
+   "descanso": 45,
+   "passos": [
+    "Deitado, braços para cima e joelhos a 90° no ar, lombar colada no chão.",
+    "Estenda braço direito e perna esquerda ao mesmo tempo até quase tocar o chão.",
+    "Volte e troque o lado, sempre com a lombar colada."
+   ],
+   "erros": [
+    "Lombar descolando",
+    "Fazer rápido"
+   ]
+  },
+  "Levantamento terra romeno": {
+   "musculos": "Posterior de coxa, glúteo, eretores",
+   "icone": "figure.strengthtraining.traditional",
+   "descanso": 150,
+   "passos": [
+    "Comece em pé com a barra, joelhos levemente flexionados.",
+    "Empurre o quadril para trás deslizando a barra pelas coxas até abaixo do joelho, costas retas.",
+    "Suba empurrando o quadril para frente e contraindo o glúteo."
+   ],
+   "erros": [
+    "Arredondar a lombar",
+    "Barra longe do corpo"
+   ]
+  },
+  "Agachamento búlgaro": {
+   "musculos": "Quadríceps, glúteo",
+   "icone": "figure.cross.training",
+   "descanso": 90,
+   "passos": [
+    "Pé de trás apoiado no banco, pé da frente um passo largo à frente.",
+    "Desça até o joelho de trás quase tocar o chão, tronco levemente inclinado.",
+    "Suba empurrando com o calcanhar da frente. Faça todas de um lado e troque."
+   ],
+   "erros": [
+    "Joelho da frente fechando para dentro",
+    "Passo curto demais"
+   ]
+  },
+  "Cadeira flexora": {
+   "musculos": "Posterior de coxa",
+   "icone": "figure.strengthtraining.functional",
+   "descanso": 75,
+   "passos": [
+    "Sentado, joelho alinhado ao eixo, rolo acima do calcanhar e coxa presa.",
+    "Flexione trazendo o rolo para baixo do banco.",
+    "Volte devagar até quase estender."
+   ],
+   "erros": [
+    "Tirar o quadril do banco",
+    "Amplitude curta"
+   ]
+  },
+  "Elevação pélvica (hip thrust)": {
+   "musculos": "Glúteo máximo",
+   "icone": "figure.strengthtraining.traditional",
+   "descanso": 120,
+   "passos": [
+    "Costas apoiadas no banco na altura das escápulas, barra com protetor sobre o quadril.",
+    "Pés firmes, empurre o quadril para cima até o tronco ficar alinhado com as coxas.",
+    "Segure 1 segundo contraindo o glúteo e desça controlando."
+   ],
+   "erros": [
+    "Arquear a lombar no topo",
+    "Pés longe demais (puxa o posterior)"
+   ]
+  },
+  "Panturrilha sentado": {
+   "musculos": "Sóleo",
+   "icone": "figure.strengthtraining.functional",
+   "descanso": 60,
+   "passos": [
+    "Sentado, joelhos sob o apoio, ponta dos pés na plataforma.",
+    "Desça o calcanhar alongando bem.",
+    "Suba ao máximo e segure 1 segundo."
+   ],
+   "erros": [
+    "Quicar",
+    "Amplitude curta"
+   ]
+  },
+  "Desenvolvimento máquina": {
+   "musculos": "Ombro anterior e lateral",
+   "icone": "figure.strengthtraining.functional",
+   "descanso": 90,
+   "passos": [
+    "Ajuste o banco para as pegadas ficarem na altura dos ombros.",
+    "Empurre para cima sem travar os cotovelos.",
+    "Desça até a altura das orelhas."
+   ],
+   "erros": [
+    "Tirar as costas do encosto",
+    "Movimento curto"
+   ]
+  },
+  "Rosca Scott": {
+   "musculos": "Bíceps",
+   "icone": "figure.strengthtraining.functional",
+   "descanso": 75,
+   "passos": [
+    "Axilas apoiadas no topo do banco Scott, braços estendidos no apoio.",
+    "Suba a barra ou halter flexionando o cotovelo.",
+    "Desça até quase estender, bem devagar."
+   ],
+   "erros": [
+    "Estender de forma brusca (risco no cotovelo)",
+    "Tirar o braço do apoio"
+   ]
+  },
+  "Tríceps testa": {
+   "musculos": "Tríceps",
+   "icone": "figure.strengthtraining.functional",
+   "descanso": 75,
+   "passos": [
+    "Deitado, barra W com braços apontados para o teto.",
+    "Flexione só os cotovelos levando a barra em direção à testa.",
+    "Estenda de volta sem abrir os cotovelos."
+   ],
+   "erros": [
+    "Cotovelos abrindo",
+    "Mexer o ombro junto"
+   ]
+  }
+ }
 }
