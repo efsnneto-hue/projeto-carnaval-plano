@@ -1,0 +1,700 @@
+{
+ "versao": "2026-12-10 · 1",
+ "atualizadoEm": "10/12/2026",
+ "days": [
+  {
+   "iso": "2026-12-07",
+   "kind": "RD",
+   "past": true
+  },
+  {
+   "iso": "2026-12-08",
+   "kind": "L",
+   "past": true
+  },
+  {
+   "iso": "2026-12-09",
+   "kind": "L",
+   "past": true
+  },
+  {
+   "iso": "2026-12-10",
+   "kind": "MN",
+   "horaTreino": "15h00",
+   "nota": "Hoje o treino fica às 15h, sem cochilo. Antes de sair: pedir mercado pelo app ou marmitas congeladas prontas pra 12 a 16/12."
+  },
+  {
+   "iso": "2026-12-11",
+   "kind": "MN",
+   "express": true
+  },
+  {
+   "iso": "2026-12-12",
+   "kind": "RD",
+   "semTreino": true,
+   "aviso": "Confirmado: sai do Mauá às 7h direto pra residência às 8h, ~25h seguidas. Hoje é só sobrevivência: proteína, água e nada de treino."
+  },
+  {
+   "iso": "2026-12-13",
+   "kind": "RD"
+  },
+  {
+   "iso": "2026-12-14",
+   "kind": "RD"
+  },
+  {
+   "iso": "2026-12-15",
+   "kind": "RD"
+  },
+  {
+   "iso": "2026-12-16",
+   "kind": "RD"
+  },
+  {
+   "iso": "2026-12-17",
+   "kind": "MN"
+  },
+  {
+   "iso": "2026-12-18",
+   "kind": "L",
+   "prep": true
+  },
+  {
+   "iso": "2026-12-19",
+   "kind": "UPARN",
+   "aviso": "Confirmado: UPA, depois noturno da residência e domingo à noite o Lefort. Leve 3 marmitas e durma tudo o que der no domingo de dia."
+  },
+  {
+   "iso": "2026-12-20",
+   "kind": "LN"
+  },
+  {
+   "iso": "2026-12-21",
+   "kind": "L"
+  },
+  {
+   "iso": "2026-12-22",
+   "kind": "L",
+   "prep": true
+  },
+  {
+   "iso": "2026-12-23",
+   "kind": "L"
+  },
+  {
+   "iso": "2026-12-24",
+   "kind": "SBD",
+   "nota": "Ceia de Natal = refeição livre da semana."
+  },
+  {
+   "iso": "2026-12-25",
+   "kind": "RD"
+  },
+  {
+   "iso": "2026-12-26",
+   "kind": "RD"
+  },
+  {
+   "iso": "2026-12-27",
+   "kind": "RD"
+  },
+  {
+   "iso": "2026-12-28",
+   "kind": "L",
+   "prep": true
+  },
+  {
+   "iso": "2026-12-29",
+   "kind": "SBD"
+  },
+  {
+   "iso": "2026-12-30",
+   "kind": "RD"
+  },
+  {
+   "iso": "2026-12-31",
+   "kind": "RD",
+   "nota": "Réveillon no plantão: se rolar ceia, vale como refeição livre."
+  },
+  {
+   "iso": "2027-01-01",
+   "kind": "RD"
+  },
+  {
+   "iso": "2027-01-02",
+   "kind": "UPA"
+  },
+  {
+   "iso": "2027-01-03",
+   "kind": "LN"
+  },
+  {
+   "iso": "2027-01-04",
+   "kind": "L",
+   "prep": true
+  },
+  {
+   "iso": "2027-01-05",
+   "kind": "RD"
+  },
+  {
+   "iso": "2027-01-06",
+   "kind": "RD"
+  },
+  {
+   "iso": "2027-01-07",
+   "kind": "RD"
+  },
+  {
+   "iso": "2027-01-08",
+   "kind": "RD"
+  },
+  {
+   "iso": "2027-01-09",
+   "kind": "RD"
+  },
+  {
+   "iso": "2027-01-10",
+   "kind": "L",
+   "prep": true,
+   "nota": "Bioimpedância de controle hoje ou no próximo dia livre (jejum, sem treino antes)."
+  },
+  {
+   "iso": "2027-01-11",
+   "kind": "RN"
+  },
+  {
+   "iso": "2027-01-12",
+   "kind": "L",
+   "prep": true,
+   "nota": "Marmitas pra 13 a 18/01: congele as dos dias 16 a 18."
+  },
+  {
+   "iso": "2027-01-13",
+   "kind": "RD"
+  },
+  {
+   "iso": "2027-01-14",
+   "kind": "RD",
+   "aviso": "Você confirmou plantão. Usei 8h–20h até você me dizer o horário certo."
+  },
+  {
+   "iso": "2027-01-15",
+   "kind": "RD",
+   "aviso": "Você confirmou plantão. Usei 8h–20h até você me dizer o horário certo."
+  },
+  {
+   "iso": "2027-01-16",
+   "kind": "UPA"
+  },
+  {
+   "iso": "2027-01-17",
+   "kind": "LN"
+  },
+  {
+   "iso": "2027-01-18",
+   "kind": "RDN",
+   "semTreino": true,
+   "aviso": "Confirmado: sai do Lefort às 7h direto pro diurno e emenda o noturno. Dia de sobrevivência, sem treino."
+  },
+  {
+   "iso": "2027-01-19",
+   "kind": "L"
+  },
+  {
+   "iso": "2027-01-20",
+   "kind": "L",
+   "prep": true
+  },
+  {
+   "iso": "2027-01-21",
+   "kind": "RD7"
+  },
+  {
+   "iso": "2027-01-22",
+   "kind": "RD7"
+  },
+  {
+   "iso": "2027-01-23",
+   "kind": "L"
+  },
+  {
+   "iso": "2027-01-24",
+   "kind": "L"
+  },
+  {
+   "iso": "2027-01-25",
+   "kind": "RDN"
+  },
+  {
+   "iso": "2027-01-26",
+   "kind": "L"
+  },
+  {
+   "iso": "2027-01-27",
+   "kind": "L",
+   "prep": true
+  },
+  {
+   "iso": "2027-01-28",
+   "kind": "RD7"
+  },
+  {
+   "iso": "2027-01-29",
+   "kind": "RD7"
+  },
+  {
+   "iso": "2027-01-30",
+   "kind": "UPA"
+  },
+  {
+   "iso": "2027-01-31",
+   "kind": "LN"
+  },
+  {
+   "iso": "2027-02-01",
+   "kind": "RDN",
+   "semTreino": true,
+   "suposto": true,
+   "aviso": "Suposição: mesmo padrão do fim de janeiro, saindo do Lefort às 7h direto pro diurno. Dia de sobrevivência, sem treino."
+  },
+  {
+   "iso": "2027-02-02",
+   "kind": "L",
+   "suposto": true
+  },
+  {
+   "iso": "2027-02-03",
+   "kind": "L",
+   "prep": true,
+   "suposto": true,
+   "nota": "Bioimpedância final."
+  },
+  {
+   "iso": "2027-02-04",
+   "kind": "RD7",
+   "suposto": true,
+   "nota": "Último treino pesado."
+  },
+  {
+   "iso": "2027-02-05",
+   "kind": "RD7",
+   "suposto": true,
+   "treinoFixo": "E",
+   "nota": "Treino leve de pump e +100 g de carbo hoje."
+  },
+  {
+   "iso": "2027-02-06",
+   "kind": "C"
+  },
+  {
+   "iso": "2027-02-07",
+   "kind": "C"
+  },
+  {
+   "iso": "2027-02-08",
+   "kind": "C",
+   "aviso": "Segunda de Carnaval: confirme se a residência tem plantão."
+  },
+  {
+   "iso": "2027-02-09",
+   "kind": "C"
+  },
+  {
+   "iso": "2027-02-10",
+   "kind": "C",
+   "nota": "Quarta de Cinzas: volta pro plano."
+  },
+  {
+   "iso": "2027-02-11",
+   "kind": "L",
+   "out": true
+  },
+  {
+   "iso": "2027-02-12",
+   "kind": "L",
+   "out": true
+  },
+  {
+   "iso": "2027-02-13",
+   "kind": "UPA",
+   "out": true
+  },
+  {
+   "iso": "2027-02-14",
+   "kind": "LN",
+   "out": true
+  }
+ ],
+ "fichas": [
+  {
+   "letra": "A",
+   "nome": "Superior força",
+   "exercicios": [
+    {
+     "nome": "Supino reto com barra",
+     "prescricao": "4 × 6–8"
+    },
+    {
+     "nome": "Remada curvada ou cavalinho",
+     "prescricao": "4 × 6–8"
+    },
+    {
+     "nome": "Desenvolvimento com halteres sentado",
+     "prescricao": "3 × 8–10"
+    },
+    {
+     "nome": "Puxada frontal aberta",
+     "prescricao": "3 × 8–10"
+    },
+    {
+     "nome": "Elevação lateral",
+     "prescricao": "3 × 12–15"
+    },
+    {
+     "nome": "Tríceps na corda",
+     "prescricao": "2 × 10–12"
+    },
+    {
+     "nome": "Rosca direta com barra",
+     "prescricao": "2 × 8–10"
+    },
+    {
+     "nome": "Abdômen: infra no banco",
+     "prescricao": "3 × 12"
+    },
+    {
+     "nome": "Abdômen: prancha lateral",
+     "prescricao": "2 × 30 s cada lado"
+    }
+   ]
+  },
+  {
+   "letra": "B",
+   "nome": "Inferior quadríceps",
+   "exercicios": [
+    {
+     "nome": "Agachamento livre ou hack",
+     "prescricao": "4 × 6–8"
+    },
+    {
+     "nome": "Leg press 45°",
+     "prescricao": "3 × 10–12"
+    },
+    {
+     "nome": "Stiff com barra",
+     "prescricao": "3 × 8–10"
+    },
+    {
+     "nome": "Cadeira extensora",
+     "prescricao": "3 × 12–15"
+    },
+    {
+     "nome": "Mesa flexora",
+     "prescricao": "3 × 10–12"
+    },
+    {
+     "nome": "Panturrilha em pé",
+     "prescricao": "4 × 10–12"
+    },
+    {
+     "nome": "Abdômen: elevação de pernas",
+     "prescricao": "3 × 12"
+    },
+    {
+     "nome": "Abdômen: prancha",
+     "prescricao": "3 × 40 s"
+    }
+   ]
+  },
+  {
+   "letra": "C",
+   "nome": "Superior volume",
+   "exercicios": [
+    {
+     "nome": "Supino inclinado com halteres",
+     "prescricao": "4 × 8–10"
+    },
+    {
+     "nome": "Puxada com triângulo",
+     "prescricao": "3 × 10–12"
+    },
+    {
+     "nome": "Crucifixo máquina (peck deck)",
+     "prescricao": "3 × 12–15"
+    },
+    {
+     "nome": "Remada baixa",
+     "prescricao": "3 × 10–12"
+    },
+    {
+     "nome": "Elevação lateral (última com drop)",
+     "prescricao": "4 × 12–20"
+    },
+    {
+     "nome": "Crucifixo inverso ou face pull",
+     "prescricao": "3 × 15"
+    },
+    {
+     "nome": "Rosca martelo + tríceps francês (bi-set)",
+     "prescricao": "3 × 10–12"
+    },
+    {
+     "nome": "Abdômen: na polia",
+     "prescricao": "3 × 12"
+    },
+    {
+     "nome": "Abdômen: dead bug",
+     "prescricao": "3 × 10 cada lado"
+    }
+   ]
+  },
+  {
+   "letra": "D",
+   "nome": "Inferior posterior + core",
+   "exercicios": [
+    {
+     "nome": "Levantamento terra romeno",
+     "prescricao": "4 × 6–8"
+    },
+    {
+     "nome": "Agachamento búlgaro",
+     "prescricao": "3 × 8–10 cada"
+    },
+    {
+     "nome": "Cadeira flexora",
+     "prescricao": "3 × 10–12"
+    },
+    {
+     "nome": "Elevação pélvica (hip thrust)",
+     "prescricao": "3 × 8–10"
+    },
+    {
+     "nome": "Panturrilha sentado",
+     "prescricao": "3 × 12–15"
+    },
+    {
+     "nome": "Abdômen: na polia",
+     "prescricao": "3 × 12"
+    },
+    {
+     "nome": "Abdômen: prancha",
+     "prescricao": "3 × 40 s"
+    }
+   ]
+  },
+  {
+   "letra": "E",
+   "nome": "Bônus ombro, braço e abdômen",
+   "exercicios": [
+    {
+     "nome": "Elevação lateral",
+     "prescricao": "4 × 15"
+    },
+    {
+     "nome": "Desenvolvimento máquina",
+     "prescricao": "3 × 10"
+    },
+    {
+     "nome": "Rosca Scott",
+     "prescricao": "3 × 10"
+    },
+    {
+     "nome": "Tríceps testa",
+     "prescricao": "3 × 10"
+    },
+    {
+     "nome": "Abdominal na polia",
+     "prescricao": "3 × 12"
+    },
+    {
+     "nome": "Elevação de pernas",
+     "prescricao": "3 × 12"
+    }
+   ]
+  }
+ ],
+ "refeicoes": [
+  {
+   "codigo": "R1",
+   "nome": "Café",
+   "descricao": "3 ovos mexidos + 1 pão francês + 1 banana + café",
+   "kcal": 435,
+   "p": 22,
+   "c": 51,
+   "g": 15
+  },
+  {
+   "codigo": "R2",
+   "nome": "Almoço (PF)",
+   "descricao": "150 g arroz + 1 concha (100 g) feijão + 150 g frango grelhado + salada à vontade + 1 col. chá azeite",
+   "kcal": 550,
+   "p": 56,
+   "c": 55,
+   "g": 10
+  },
+  {
+   "codigo": "R3",
+   "nome": "Lanche",
+   "descricao": "1 scoop whey (30 g) + 30 g aveia + 1 maçã, no shaker",
+   "kcal": 305,
+   "p": 28,
+   "c": 35,
+   "g": 3
+  },
+  {
+   "codigo": "R4",
+   "nome": "Jantar",
+   "descricao": "150 g carne magra (patinho, alcatra, lagarto) + 200 g batata + legumes",
+   "kcal": 500,
+   "p": 49,
+   "c": 44,
+   "g": 13
+  },
+  {
+   "codigo": "R5",
+   "nome": "Ceia",
+   "descricao": "1 iogurte proteico + 1 col. sopa (15 g) pasta de amendoim",
+   "kcal": 210,
+   "p": 19,
+   "c": 13,
+   "g": 9
+  }
+ ],
+ "trocas": [
+  {
+   "titulo": "Carbo (≈40 g)",
+   "itens": [
+    "150 g arroz branco ou integral",
+    "200 g batata inglesa",
+    "180 g batata-doce",
+    "130 g mandioca cozida",
+    "150 g macarrão cozido",
+    "150 g cuscuz de milho",
+    "1½ pão francês",
+    "2 fatias pão integral + 1 fruta"
+   ]
+  },
+  {
+   "titulo": "Proteína (≈45 g)",
+   "itens": [
+    "150 g peito de frango",
+    "150 g patinho, alcatra ou lagarto",
+    "180 g tilápia ou peixe branco",
+    "150 g carne moída magra",
+    "1 lata de atum + 2 ovos",
+    "4 ovos + 4 claras"
+   ]
+  },
+  {
+   "titulo": "Café da manhã",
+   "itens": [
+    "Ovos + pão francês + fruta (modelo)",
+    "Tapioca (2 col. goma) com 2 ovos e 30 g queijo branco",
+    "Cuscuz (100 g) com 2 ovos + fruta",
+    "Iogurte proteico + 30 g aveia + fruta + 1 col. chá mel",
+    "Pão integral com 2 ovos e 1 fatia de queijo"
+   ]
+  },
+  {
+   "titulo": "Lanche",
+   "itens": [
+    "Whey + aveia + fruta (modelo)",
+    "Pão integral + 80 g frango desfiado + requeijão light",
+    "Iogurte proteico + 20 g granola",
+    "150 g cottage + fruta",
+    "2 ovos cozidos + fruta + 1 fatia queijo"
+   ]
+  },
+  {
+   "titulo": "Jantar",
+   "itens": [
+    "Carne + batata + legumes (modelo)",
+    "Omelete de 3 ovos com legumes + 1 pão",
+    "Strogonoff de frango com creme de leite light + arroz",
+    "Crepioca de frango",
+    "Repetir o PF do almoço"
+   ]
+  },
+  {
+   "titulo": "Frutas (1 porção)",
+   "itens": [
+    "1 banana",
+    "1 maçã ou pera",
+    "2 fatias de mamão",
+    "1 xícara de abacaxi ou melancia",
+    "10 morangos + 1 kiwi"
+   ]
+  }
+ ],
+ "preparo": [
+  {
+   "t": "0′",
+   "x": "Feijão na pressão (se não tiver congelado). Forno a 200 °C com batatas e legumes em cubos, sal e azeite."
+  },
+  {
+   "t": "10′",
+   "x": "Frango temperado (alho, limão, páprica) na airfryer ou assadeira."
+  },
+  {
+   "t": "20′",
+   "x": "Arroz: 2 xícaras cruas rendem ~6 porções."
+  },
+  {
+   "t": "30′",
+   "x": "Patinho moído ou em bife refogado com cebola e tomate."
+  },
+  {
+   "t": "50′",
+   "x": "Ovos cozidos (6 a 12), 10 minutos."
+  },
+  {
+   "t": "70′",
+   "x": "Montar potes: 4–5 de almoço, 4–5 de jantar. Etiquetar o dia."
+  },
+  {
+   "t": "95′",
+   "x": "Geladeira os 3 primeiros dias, freezer o resto."
+  }
+ ],
+ "mercado": [
+  "1 kg peito de frango",
+  "1 kg patinho (bife ou moído)",
+  "1 dúzia de ovos",
+  "Arroz e feijão",
+  "1,5 kg batata e/ou batata-doce",
+  "1 kg legumes: brócolis, cenoura, abobrinha",
+  "Folhas e tomate",
+  "5 iogurtes proteicos",
+  "Aveia, whey, pasta de amendoim",
+  "Pão francês ou integral",
+  "7–10 frutas",
+  "Alho, cebola, limão, páprica, azeite"
+ ],
+ "sono": [
+  {
+   "t": "Antes do 1º noturno",
+   "x": "Dorme tarde na véspera (1h) e acorda tarde (9h30–10h). Cochilo de 60–90 min às 15h com alarme. Refeição completa antes de sair."
+  },
+  {
+   "t": "Durante o noturno",
+   "x": "Marmita principal até ~23h. Depois só um lanche proteico leve por volta de 2h30. Das 3h às 7h, evite comer. Última cafeína às 3h."
+  },
+  {
+   "t": "Volta do noturno",
+   "x": "Óculos escuros no caminho. Em casa: shake ou iogurte, banho, quarto escuro (blackout, 18–20 °C), dorme até ~14h30. Se tem outro noturno, até ~15h30."
+  },
+  {
+   "t": "Dia seguinte ao noturno",
+   "x": "Acorda até 14h30, pega luz, treina no fim da tarde se dormiu 5h+, e vai pra cama entre 23h e meia-noite."
+  },
+  {
+   "t": "Semana de residência 8h–20h",
+   "x": "Chega 21h30, treina 21h45 na academia 24h, janta 22h45, cama 23h45, acorda 6h45. Sem treino, cama 23h15."
+  },
+  {
+   "t": "Dias livres",
+   "x": "Cama até meia-noite e meia, acorda até 9h. No máximo ~1h30 de diferença dos dias de plantão."
+  }
+ ]
+}
