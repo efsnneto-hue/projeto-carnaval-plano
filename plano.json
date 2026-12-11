@@ -1,5 +1,5 @@
 {
- "versao": "2026-12-11 · 7",
+ "versao": "2026-12-11 · 8",
  "atualizadoEm": "11/12/2026",
  "days": [
   {
@@ -27,7 +27,81 @@
    "iso": "2026-12-11",
    "kind": "MN",
    "horaTreino": "16h00",
-   "aviso": "Sai do Mauá às 7h, chega ~8h30: shake e cama até 10h45. 11h30 botox do Felipe com o Arthur, depois almoço perto de casa (proteína grelhada, arroz, feijão e salada no lugar do PF). Descanso das 14h às 16h, treino das 16h às 17h30 e às 17h30 sai da academia direto pro Mauá. Leve mochila com roupa, toalha, marmita e o lanche pós-treino."
+   "aviso": "Sai do Mauá às 7h, chega ~8h30: shake e cama até 10h45. 11h30 botox do Felipe com o Arthur, depois almoço perto de casa (proteína grelhada, arroz, feijão e salada no lugar do PF). Descanso das 14h às 16h, treino das 16h às 17h30 e às 17h30 sai da academia direto pro Mauá. Leve mochila com roupa, toalha, marmita e o lanche pós-treino.",
+   "agenda": [
+    {
+     "hora": "07h00",
+     "texto": "Fim do plantão no Mauá, volta pra casa (óculos escuros)",
+     "tipo": "work"
+    },
+    {
+     "hora": "08h30",
+     "texto": "Chega em casa: shake (1 scoop whey + 1 banana) e banho rápido"
+    },
+    {
+     "hora": "08h45",
+     "texto": "Dormir até 10h45: quarto escuro, celular longe",
+     "tipo": "night"
+    },
+    {
+     "hora": "10h45",
+     "texto": "Acordar",
+     "tipo": "night"
+    },
+    {
+     "hora": "11h00",
+     "texto": "R1 rápido: iogurte proteico + fruta"
+    },
+    {
+     "hora": "11h30",
+     "texto": "Compromisso (botox)"
+    },
+    {
+     "hora": "12h30",
+     "texto": "R2 almoço perto de casa: proteína grelhada, arroz, feijão e salada"
+    },
+    {
+     "hora": "14h00",
+     "texto": "Descanso até 16h (cochilo com alarme)",
+     "tipo": "night"
+    },
+    {
+     "hora": "15h45",
+     "texto": "Lanche pré-treino: banana; arrumar mochila (roupa, toalha, marmita, lanche pós-treino)"
+    },
+    {
+     "hora": "16h00",
+     "texto": "{treino} (express)",
+     "tipo": "train"
+    },
+    {
+     "hora": "17h30",
+     "texto": "Sai da academia direto pro Mauá (~1h30 de trajeto)",
+     "tipo": "alert"
+    },
+    {
+     "hora": "17h45",
+     "texto": "Lanche pós-treino no caminho: whey + fruta"
+    },
+    {
+     "hora": "19h00",
+     "texto": "Extra Mauá noturno 19h–7h",
+     "tipo": "work"
+    },
+    {
+     "hora": "22h30",
+     "texto": "R4 marmita do plantão (proteína + legumes + carbo)"
+    },
+    {
+     "hora": "02h30",
+     "texto": "R5 lanche leve: iogurte proteico ou whey"
+    },
+    {
+     "hora": "03h00",
+     "texto": "Última cafeína. Até 7h, só água e chá",
+     "tipo": "alert"
+    }
+   ]
   },
   {
    "iso": "2026-12-12",
