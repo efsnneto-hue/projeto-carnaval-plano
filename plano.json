@@ -1,5 +1,5 @@
 {
- "versao": "2026-12-11 · 4",
+ "versao": "2026-12-11 · 5",
  "atualizadoEm": "11/12/2026",
  "days": [
   {
@@ -26,9 +26,8 @@
   {
    "iso": "2026-12-11",
    "kind": "MN",
-   "express": true,
-   "horaTreino": "17h45",
-   "aviso": "Dia com compromisso: sai do Mauá às 7h, shake e cama até 10h45 (sono 1). 11h30 botox do Felipe com o Arthur, depois almoço perto de casa: no lugar do PF, prato com proteína grelhada, arroz, feijão e salada. Cama de novo das 13h45 às 17h15 (sono 2), treino express às 17h45 e refeição completa antes do noturno."
+   "semTreino": true,
+   "aviso": "Sai do Mauá às 7h, chega ~8h30: shake e cama até 10h45. 11h30 botox do Felipe com o Arthur, depois almoço perto de casa (proteína grelhada, arroz, feijão e salada no lugar do PF). Cama das 13h45 às 16h15, banho, refeição completa e sai às 17h30 com marmita (1h30 até o Mauá). Sem treino hoje."
   },
   {
    "iso": "2026-12-12",
