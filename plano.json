@@ -1,5 +1,5 @@
 {
- "versao": "2026-12-11 · 6",
+ "versao": "2026-12-11 · 7",
  "atualizadoEm": "11/12/2026",
  "days": [
   {
@@ -26,8 +26,8 @@
   {
    "iso": "2026-12-11",
    "kind": "MN",
-   "horaTreino": "14h00",
-   "aviso": "Sai do Mauá às 7h, chega ~8h30: shake e cama até 10h45. 11h30 botox do Felipe com o Arthur, depois almoço perto de casa (proteína grelhada, arroz, feijão e salada no lugar do PF). Descansa um pouco, treina das 14h às 16h e sai da academia direto pro Mauá até 17h30. Leve mochila com roupa, toalha, marmita e o lanche pós-treino. Descanse no noturno."
+   "horaTreino": "16h00",
+   "aviso": "Sai do Mauá às 7h, chega ~8h30: shake e cama até 10h45. 11h30 botox do Felipe com o Arthur, depois almoço perto de casa (proteína grelhada, arroz, feijão e salada no lugar do PF). Descanso das 14h às 16h, treino das 16h às 17h30 e às 17h30 sai da academia direto pro Mauá. Leve mochila com roupa, toalha, marmita e o lanche pós-treino."
   },
   {
    "iso": "2026-12-12",
