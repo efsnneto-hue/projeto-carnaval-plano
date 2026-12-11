@@ -1,5 +1,5 @@
 {
- "versao": "2026-12-11 · 2",
+ "versao": "2026-12-11 · 3",
  "atualizadoEm": "11/12/2026",
  "days": [
   {
@@ -26,8 +26,7 @@
   {
    "iso": "2026-12-11",
    "kind": "MN",
-   "semTreino": true,
-   "aviso": "Mudou: você segura o plantão do chefe e sai do Mauá às 10h (não 7h). Em casa: shake ou iogurte, banho e quarto escuro; durma das ~11h às ~17h, com alarme. Acorde, faça uma refeição completa e saia pro noturno com marmita. Sem treino hoje: o sono vem primeiro."
+   "express": true
   },
   {
    "iso": "2026-12-12",
