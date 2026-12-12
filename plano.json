@@ -1,6 +1,6 @@
 {
- "versao": "2026-12-11 · 8",
- "atualizadoEm": "11/12/2026",
+ "versao": "2026-12-12 · 1",
+ "atualizadoEm": "12/12/2026",
  "days": [
   {
    "iso": "2026-12-07",
@@ -27,7 +27,7 @@
    "iso": "2026-12-11",
    "kind": "MN",
    "horaTreino": "16h00",
-   "aviso": "Sai do Mauá às 7h, chega ~8h30: shake e cama até 10h45. 11h30 botox do Felipe com o Arthur, depois almoço perto de casa (proteína grelhada, arroz, feijão e salada no lugar do PF). Descanso das 14h às 16h, treino das 16h às 17h30 e às 17h30 sai da academia direto pro Mauá. Leve mochila com roupa, toalha, marmita e o lanche pós-treino.",
+   "aviso": "O que rolou: o botox atrasou e o almoço também, chegou em casa quase 16h e não deu pra treinar. Mercado entregue em casa, e o Felipe fez a marmita.",
    "agenda": [
     {
      "hora": "07h00",
@@ -107,7 +107,7 @@
    "iso": "2026-12-12",
    "kind": "RD",
    "semTreino": true,
-   "aviso": "Confirmado: sai do Mauá às 7h direto pra residência às 8h, ~25h seguidas. Hoje é só sobrevivência: proteína, água e nada de treino."
+   "aviso": "Confirmado: sai do Mauá às 7h direto pra residência às 8h, ~25h seguidas. O Felipe entrega a marmita na troca do plantão. Hoje é só sobrevivência: proteína, água e nada de treino."
   },
   {
    "iso": "2026-12-13",
